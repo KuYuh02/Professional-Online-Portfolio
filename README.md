@@ -5,7 +5,7 @@ Personal portfolio website showcasing my education, projects, work experience, c
 **Live site:** https://kuyuh02.github.io/Professional-Online-Portfolio/
 
 
-![Portfolio screenshot](assets/screenshot.png)
+![Portfolio screenshot](assets/screenshot.PNG)
 
 ## About
 
